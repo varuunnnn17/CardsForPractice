@@ -1,0 +1,67 @@
+.cards{
+    h1{
+        text-align: center;
+        padding: 1vh 0;
+        background: rgb(31, 56, 31);
+        color: greenyellow;
+        text-shadow: 1px 1px 2px black;
+
+    }
+    .container{
+        margin: 5vh auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        row-gap: 10vh;
+        column-gap: 2vw;
+        text-align: center;
+        .card{
+            border: solid 1px black;
+            height: 50vh;
+            width: 250px;
+            padding: 2vh 5px;
+            box-shadow: 5px  5px 10px rgb(249, 244, 244);
+            border-radius: 10px;
+            background: rgb(42, 41, 41);
+            opacity: 0.8;
+            transition: all .5s;
+            overflow: hidden;
+
+            img{
+                transition: all .5s;
+                margin-top: 2vh;
+                width: 90%;
+                filter: blur(7px);
+                &:hover{
+                    transform: scale(1.1) rotate(360deg);
+                    filter: blur(0) brightness(120%);
+                }
+            }
+            .title{
+                margin: 2vh;
+                font-size: large;
+                font-weight: bold;
+                text-transform: uppercase;
+                color: rgb(255, 255, 255);
+            }
+            .desc{
+                text-align: justify;
+                width: 85%;
+                margin: auto;
+                text-indent: 5vw;
+                font-size: small;
+                color: rgb(151, 144, 117);
+
+            }
+            .id{
+                font-size: large;
+                color: rgb(0, 229, 255);
+            }
+        }
+       .card:hover{
+        opacity: 1;
+        transform: scale(1.1);
+            
+       } 
+    }
+}
